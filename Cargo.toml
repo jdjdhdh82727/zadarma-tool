@@ -1,0 +1,21 @@
+[package]
+name = "zadarma-tool"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "zadarma-tool"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+base64 = "0.22"
+clap = { version = "4.5", features = ["derive", "env"] }
+dirs = "5.0"
+hmac = "0.12"
+md5 = "0.7"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "multipart", "rustls-tls"] }
+rpassword = "7.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha1 = "0.10"
